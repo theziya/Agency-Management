@@ -1,41 +1,73 @@
-### Agency Management
+Installation Guide
 
-custom Frappe application designed to manage agencies and their associated items.
+ Prerequisites
 
-### Installation
+    • OS: Ubuntu 22.04 LTS (recommended)
+    • Python: 3.11+
+    • Node.js: 18+
+    • Yarn
+    • Redis
+    • MariaDB: 10.6+
+    • ERPNext: v15 (installed via bench)
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+ Installation Steps
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch develop
-bench install-app agency_management
-```
-
-### Contributing
-
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
-
-```bash
-cd apps/agency_management
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### CI
-
-This app can use GitHub Actions for CI. The following workflows are configured:
-
-- CI: Installs this app and runs unit tests on every push to `develop` branch.
-- Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
+    • Clone the App into your bench:
+      
+cd frappe-bench/apps
+git clone https://github.com/yourusername/agency_management.git
 
 
-### License
+    • Install the App on your site:
+      
+bench new-app agency_management
+bench --site my.db install-app agency_management
+	cd ..
+	bench --site my.db install-app agency_management
 
-mit
+    • Apply Migrations and Restart:
+
+bench migrate bench restart
+
+
+Module 1: Agency Management
+
+Agency DocType
+
+    • Fields: Territory, Primary Contact, Is Active
+    • Linked Agency Item child table
+
+Agency Item (Child Table)
+
+    • Fields: Item Code, Min Order Qty, Lead Time (Days)
+
+Validations
+
+    • Prevent adding items if Agency is Inactive
+    • Button “Create Supplier”: generates a Supplier from the Agency.
+    • Inactive Agencies show in red on list view.
+
+Script Report: Agency Lead Time
+
+    • Displays Agency → Item mappings
+    • Includes Min Order Qty and Lead Time
+
+
+Module 2: Manufacturer–Item Mapping
+
+Manufacture DocType
+
+    • Fields: Description, Is Blocked
+
+Manufacture Item DocType
+
+    • Fields: Manufacturer, Item Code, Part Number, Price, Is Blocked
+
+
+Validations
+
+    • Ensure (manufacturer, item_code) pair is unique.
+    • Block adding Manufacturer Items if Manufacturer is marked as blocked.
+    • Auto-fill part_number with item_code if left blank.
+      
+

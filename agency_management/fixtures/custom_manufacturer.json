@@ -1,0 +1,20 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer",
+  "gln": "34346",
+  "is_blocked": 0,
+  "manufacturer_name": "Fazal",
+  "modified": "2025-08-30 04:42:09.108458",
+  "name": "Fazal"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer",
+  "gln": "0981",
+  "is_blocked": 0,
+  "manufacturer_name": "bibin",
+  "modified": "2025-08-30 12:22:13.211652",
+  "name": "bibin"
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer Item",
+  "gtin": null,
+  "item_code": "SKU001",
+  "manufacturer": "bibin",
+  "modified": "2025-08-30 12:23:03.137005",
+  "name": "CUSTOM-MFG-2025-00002",
+  "naming_series": "CUSTOM-MFG-.YYYY.-",
+  "part_number": "SKU001"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Custom Manufacturer Item",
+  "gtin": null,
+  "item_code": "SKU001",
+  "manufacturer": "Fazal",
+  "modified": "2025-08-30 15:19:11.494419",
+  "name": "CUSTOM-MFG-2025-00003",
+  "naming_series": "CUSTOM-MFG-.YYYY.-",
+  "part_number": "SKU001"
+ }
+]

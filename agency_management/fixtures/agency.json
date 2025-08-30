@@ -1,0 +1,69 @@
+[
+ {
+  "agency_name": "LTD Traderes",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 0,
+  "items": [],
+  "modified": "2025-08-30 15:20:22.275022",
+  "name": "LTD Traderes",
+  "primary_contact": "test",
+  "territory": "India"
+ },
+ {
+  "agency_name": "TATA",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 1,
+  "items": [
+   {
+    "item_code": "SKU001",
+    "lead_time_days": 0,
+    "min_order_qty": 1.0,
+    "parent": "TATA",
+    "parentfield": "items",
+    "parenttype": "Agency"
+   }
+  ],
+  "modified": "2025-08-30 12:03:56.921568",
+  "name": "TATA",
+  "primary_contact": "test",
+  "territory": "India"
+ },
+ {
+  "agency_name": "NANO",
+  "docstatus": 0,
+  "doctype": "Agency",
+  "is_active": 1,
+  "items": [
+   {
+    "item_code": "SKU001",
+    "lead_time_days": 1,
+    "min_order_qty": 1000.0,
+    "parent": "NANO",
+    "parentfield": "items",
+    "parenttype": "Agency"
+   },
+   {
+    "item_code": "SKU002",
+    "lead_time_days": 0,
+    "min_order_qty": 1.0,
+    "parent": "NANO",
+    "parentfield": "items",
+    "parenttype": "Agency"
+   },
+   {
+    "item_code": "SKU001",
+    "lead_time_days": 0,
+    "min_order_qty": 1.0,
+    "parent": "NANO",
+    "parentfield": "items",
+    "parenttype": "Agency"
+   }
+  ],
+  "modified": "2025-08-30 12:15:46.610903",
+  "name": "NANO",
+  "primary_contact": "test",
+  "territory": "All Territories"
+ }
+]
